@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&family=Koulen&display=swap');
+
+body {
+    font-family: 'Khmer OS Battambang', sans-serif;
+    background-color: #f8fafc;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #334155;
+}
+
+.header-title, .footer-logo, .province-title {
+    font-family: 'Koulen', sans-serif;
+    margin: 0;
+}
+.header-title { 
+    font-size: 32px; 
+    color: #ffffff; 
+    letter-spacing: 0.5px; 
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+.province-title { font-size: 30px; }
+.footer-logo { font-size: 24px; color: #ffffff; margin-bottom: 4px; }
+
+.header-inner, .footer-inner, .header-banner-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.container {
+    max-width: 3000px;
+    margin: 40px 10px;
+    padding: 0 10px;
+    flex: 2;
+}
+
+header, .province-header {
+    background-color: #008080; /* Unified Teal tone */
+    padding: 22px 0;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-links, .quick-nav-icons { 
+    display: flex; 
+    gap: 16px; 
+}
+
+.nav-link {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1e3a8a;
+    background-color: #eff6ff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    transition: all 0.2s ease;
+    border: 1px solid #dbeafe;
+}
+
+.nav-link:hover {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.15);
+}
+
+.icon-btn {
+    text-decoration: none;
+    font-size: 24px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 12px;
+    border-radius: 50%;
+    transition: background 0.2s;
+}
+
+.icon-btn:hover { background: rgba(255, 255, 255, 0.4); }
+
+.top {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 12px;
+    padding: 50px;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.006);
+    margin-bottom: 30px;
+}
+
+.top a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    background-color: #f1f5f9;
+    padding: 12px 8px;
+    text-align: center;
+    border-radius: 10px;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid #e2e8f0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.top a:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.overview-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin: 30px 0;
+    align-items: center;
+}
+
+.details-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #e2e8f0;
+    margin: 40px 0;
+}
+
+.featured-img, .side-img {
+    width: 100%;
+    border: 4px solid #008080;
+}
+
+.featured-img { 
+    max-height: 350px; 
+    object-fit: cover; 
+    border-radius: 12px; 
+}
+
+.side-img { 
+    border-width: 3px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05); 
+}
+
+.overview-links-card { 
+    background: #f8fafc; 
+    padding: 25px; 
+    border-radius: 12px; 
+}
+
+.overview-links-card h2 { 
+    font-size: 20px; 
+    color: #1e293b; 
+    margin-top: 0; 
+}
+
+.anchor-links { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+}
+
+.anchor-links li { margin: 12px 0; }
+
+.anchor-links a {
+    color: #4b0082;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+.anchor-links a:hover { 
+    color: #008080; 
+    text-decoration: underline; 
+}
+
+.section-heading { 
+    color: #1e3a8a; 
+    font-size: 18px; 
+    margin-bottom: 10px; 
+    position: relative; 
+    padding-left: 12px; 
+}
+
+.section-heading::before { 
+    content: "-"; 
+    position: absolute; 
+    left: 0; 
+    color: #008080; 
+    font-weight: bold; 
+}
+
+.text-content p { line-height: 1.7; font-size: 15px; color: #334155; text-align: justify; }
+
+footer { background-color: #008080; color: #94a3b8; padding: 5px 10px; margin-top: auto; font-size: 10px; }
+.footer-inner { flex-wrap: wrap; gap: 20px; }
+.footer-inner p { margin: 0; }
+.footer-links { list-style: none; padding: 0; margin: 0 0 8px 0; display: flex; gap: 24px; }
+.footer-link { color: #94a3b8; text-decoration: none; font-weight: 600; transition: color 0.2s ease; }
+.footer-link:hover { color: #38bdf8; }
+.footer-contact { color: #ffffff; font-size: 15px; }
+
+@media (max-width: 768px) {
+    .header-inner, .footer-inner { flex-direction: column; text-align: center; }
+    .nav-links, .footer-links { margin-top: 16px; justify-content: center; }
+    .top { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); padding: 16px; }
+}
+.me {
+  width: 90%;
+  height: auto;
+  max-width: 450px;
+  margin: 120px auto 60px;
+  background: #ffffff; 
+  padding: 30px 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.me img {
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.me h1 {
+  font-size: 24px;
+  color: #1c1e67;
+  margin-bottom: 15px;
+}
+
+.me .info {
+  color: #444444;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.me p {
+  color: #444444;
+  margin-bottom: 8px;
+}
+
+.me a {
+  font-family: 'Khmer OS Battambang', 'Battambang', sans-serif;
+  text-decoration: none;
+}
+
+.socail {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.socail img {
+  width: 40px; 
+  height: auto;
+  transition: transform 0.2s ease;
+}
+
+.socail img:hover {
+  transform: scale(1.1);
+}
